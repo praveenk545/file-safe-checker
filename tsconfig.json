@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "outDir": "./lib",
+    "target": "ES6",
+    "module": "CommonJS",
+    "declaration": true,
+    "noImplicitAny": true
+  },
+
+  "include": ["src"], // which files to compile
+  "exclude": ["node_modules", "**/__tests__/*"] // which files to skip
+}
+
+// target: the language used for the compiled output. Compiling to es6 will make our package compatible with browsers.
+// module: the module manager used in the compiled output.
+// declaration: This should be true when building a package. Typescript will then also export types of definitions together with the compiled JavaScript code so the package can be used with both typescript and JavaScript.
+// outDir: Compiled output will be written to his folder.
+// include: Source files path. In this case src folder.
+// exclude: What we want to exclude from being compiled by the ts
